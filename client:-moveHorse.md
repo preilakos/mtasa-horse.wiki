@@ -1,0 +1,1 @@
+function moveHorse _Takes all responsibility about horse moving_
